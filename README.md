@@ -118,9 +118,11 @@ Distribution of percent unhealthy responses
 <img width="1702" height="1361" alt="percent_unhealthy_distribution" src="https://github.com/user-attachments/assets/36c4999e-e10a-407d-8d5f-5ab2ed9f487a" />
 The participant's score falls in the 40–50% bin for Foods only and the 70–80% bin for Foods + carb information, so the two conditions do not overlap. With more participants, this histogram will show how much people vary and whether the carb distribution is consistently shifted to the right.
 
+
 Hope you enjoy the experiment!
 
 References:
 Hare, T. A., Camerer, C. F., & Rangel, A. (2009). Self-control in decision-making involves modulation of the vmPFC valuation system. Science, 324(5927), 646–648.
+
 Cecchini, M., & Warin, L. (2016). Impact of food labelling systems on food choices and eating behaviours: A systematic review and meta-analysis of randomized studies. Obesity Reviews, 17(3), 201–210.
 
