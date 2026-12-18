@@ -1,0 +1,16 @@
+,food,image,Carb,available,trialstart,hilo,Null,carb
+2,stimuli/baguette oil.jpg,9,0,1,11,Hi,2,50g
+3,stimuli/doughnuts.jpg,24,1,1,17,Hi,1,39g
+4,stimuli/burger.jpg,14,1,0,22,Hi,4,39g
+5,stimuli/mac & cheese.jpg,40,1,1,30,Hi,2,41g
+9,stimuli/raisins.jpg,52,1,1,52,Hi,2,125g
+10,stimuli/froot loops w milk.jpg,28,1,1,58,Lo,1,37g
+13,stimuli/PB.jpg,46,0,1,80,Lo,1,8g
+16,stimuli/broccoli cauliflower.jpg,12,0,1,97,Lo,2,6g
+17,stimuli/baked potato.jpg,10,1,0,103,Lo,7,37g
+22,stimuli/american cheese.jpg,3,0,1,142,Lo,2,5g
+30,stimuli/granola w milk.jpg,29,1,1,186,Hi,2,75g
+58,stimuli/yellow popcorn.jpg,74,0,1,367,Lo,1,6.5g
+62,stimuli/bagel plain.jpg,8,1,1,389,Hi,2,56g
+71,stimuli/trail mix.jpg,70,1,1,452,Hi,1,67g
+75,stimuli/cupcakes am.jpg,23,0,1,473,Lo,3,25g
