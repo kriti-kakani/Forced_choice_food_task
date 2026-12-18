@@ -9,7 +9,7 @@ The task is a speeded two-alternative forced-choice (2AFC) categorisation task. 
 
 Nutrition labels, calorie and macronutrient values of foods changes how people evaluate food. A meta-analysis of randomised studies found that labelling systems can shift food choices, although the effects vary depending on the format of the label (Cecchini & Warin, 2016). What is less clear is whether a single number, such as carbohydrate content, changes people's immediate perception of a food's healthiness, especially if they are conscious about their carbohydrate consumption, as influenced by low carb or keto diets.
 
-# Project overview
+# 1. Project overview
 
 This experiment shows carb content next to a daily reference value, and measures whether it changes healthy/unhealthy judgements of the same set of foods. It has a within-subjects design in which each participant judges every food both with and without the label. The design could later be extended to compare groups. For example, people managing their carbohydrate intake (such as people with diabetes or on low-carb diets) may be more sensitive to the label than the general population.
 
