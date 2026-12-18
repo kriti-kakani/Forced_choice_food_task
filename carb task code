@@ -1,4 +1,4 @@
-```python
+```
 from psychopy.gui import DlgFromDict
 from psychopy.visual import Window, TextStim, ImageStim
 from psychopy.core import Clock
@@ -321,8 +321,11 @@ plt.savefig(base_dir + "results/figures/percent_unhealthy_distribution.png", dpi
 plt.close()
 
 data_files = glob.glob(base_dir + "sub-*_carb_output.csv")
-print("Files found:", data_files) 
+print("Files found:", data_files)
 ```
+
+
+
 
 
 
