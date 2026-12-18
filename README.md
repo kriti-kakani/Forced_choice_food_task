@@ -74,6 +74,8 @@ Each main block shows every food in the food list exactly once, in a newly shuff
 * rt --> Reaction time in seconds, from image onset to key press
 
 # 7. Running the experiment
+- Download all files using the "download zip" option on the green code button.
+  
 - Update the file paths. At the top of Prog_for_psyc_code.py, change base_dir, img_dir and the pd.read_csv(...) path to where the project folder is on your computer. Also update base_dir in the analysis section. I have specifically given all document lines under #Loading documents in line 36.
 
 - Open a terminal in the project folder and run:
