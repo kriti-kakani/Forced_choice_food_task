@@ -39,16 +39,7 @@ Recorded for further analysis
 
 - What each trial looks like:
 
- ┌───────────────┐     ┌─────────────────────────────────────┐     ┌──────────────────────┐
- │               │     │ Daily recommended carb intake is 200g│     │                      │
- │               │     │                         (carb block) │     │                      │
- │       +       │ ──► │            [food image]              │ ──► │ You pressed HEALTHY  │
- │               │     │          Carbs: 22g  (carb block)    │     │                      │
- │               │     │  left = HEALTHY   right = UNHEALTHY  │     │                      │
- └───────────────┘     └─────────────────────────────────────┘     └──────────────────────┘
-     Fixation                  Stimulus + response                    Feedback
-     1000 ms                   until key press (no limit)             1000 ms, practice only
-
+**Fixation** (1000 ms) → **Food image + response** (until key press) → **Feedback** (1000 ms, practice only)
      
 # 4. Experimental blocks
 1. Dialog box: participant ID and session number
