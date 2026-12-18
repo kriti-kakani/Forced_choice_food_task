@@ -9,19 +9,19 @@ The task is a speeded two-alternative forced-choice (2AFC) categorisation task. 
 
 Nutrition labels, calorie and macronutrient values of foods changes how people evaluate food. A meta-analysis of randomised studies found that labelling systems can shift food choices, although the effects vary depending on the format of the label (Cecchini & Warin, 2016). What is less clear is whether a single number, such as carbohydrate content, changes people's immediate perception of a food's healthiness, especially if they are conscious about their carbohydrate consumption, as influenced by low carb or keto diets.
 
-#Project overview
+# Project overview
 
 This experiment shows carb content next to a daily reference value, and measures whether it changes healthy/unhealthy judgements of the same set of foods. It has a within-subjects design in which each participant judges every food both with and without the label. The design could later be extended to compare groups. For example, people managing their carbohydrate intake (such as people with diabetes or on low-carb diets) may be more sensitive to the label than the general population.
 
 
-#2. Hypothesis
+# 2. Hypothesis
 
 Participants will judge a higher percentage of foods as unhealthy when carb information is shown than when only the food picture is shown. Pairing an explicit carb value with a 200 g daily limit should make the carbohydrate cost of each food more salient.
 
 H1: mean % unhealthy (Foods + carb information) > mean % unhealthy (Foods only)
 H0: no difference between conditions
 
-#3. Task design
+# 3. Task design
 
 Independent variable: 
 
@@ -37,7 +37,7 @@ Recorded for further analysis
 - Carb category of each food (hilo: Hi vs Lo)
 - Block order (part: whether the condition came first or second)
 
-#4. Experimental blocks
+# 4. Experimental blocks
 1. Dialog box: participant ID and session number
 2. Welcome screen (2 s) and instructions
 3. 4 practice trials: random foods, with feedback, not saved
@@ -48,7 +48,7 @@ Recorded for further analysis
 
 Each main block shows every food in the food list exactly once, in a newly shuffled order. Total main trials = 2 × the number of foods in foodlist3_edited_17thnov.csv. The results are processed and saved after the thank you screen goes away.
 
-#5. Parameter customisation
+# 5. Parameter customisation
 - Practice trials. Change n_practice to give more or less practice. Practice data is never saved, so this does not affect the output file.
 - Timing. The fixation and feedback durations are set by the wait() calls. A response deadline could be added by breaking out of the response loop once trialclock.getTime() exceeds a limit. Note that rt would then need a missing value for trials with no response.
 - Reference value. The 200 g recommendation is plain text in carb_msg. It can be changed to a different guideline, or removed, to test whether the carb number alone has the same effect.
@@ -56,8 +56,8 @@ Each main block shows every food in the food list exactly once, in a newly shuff
 - Keys. If the response keys are changed, update the instruction text and remind_txt too, so participants are shown the correct mapping.
 - Full screen. For real data collection, set fullscr=True so that other windows and notifications cannot distract participants.
 
-#6. Running the experiment
-- Update the file paths. At the top of Prog_for_psyc_code.py, change base_dir, img_dir and the pd.read_csv(...) path to where the project folder is on your computer. Also update base_dir in the analysis section.
+# 6. Running the experiment
+- Update the file paths. At the top of Prog_for_psyc_code.py, change base_dir, img_dir and the pd.read_csv(...) path to where the project folder is on your computer. Also update base_dir in the analysis section. I have specifically given all document lines under #Loading documents in line 36.
 
 - Open a terminal in the project folder and run:
 bash
@@ -71,14 +71,14 @@ python Prog_for_psyc_code.py
 
 Note on participant IDs. Data is saved to sub-<participant_id>_carb_output.csv after every trial, so nothing is lost if the experiment stops early. Running the same ID again overwrites that file, so use a new ID for each participant.
 
-#7. During the experiment
+# 7. During the experiment
 Key	Actions: 
 Left arrow for the food is healthy
 Right arrow	for the food is unhealthy
 Enter	to move past the instruction, practice-end and break screens
 Q to quit early during practice or main trials. Data collected so far is saved.
 
-#8. Analysis
+# 8. Analysis
 
 The analysis is the second half of "Prog_for_psyc_code.py" and runs automatically after the experiment window closes. It re-analyses every participant file in base_dir each time it runs.
 
