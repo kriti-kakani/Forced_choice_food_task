@@ -87,7 +87,22 @@ Here is an example of the CSV for each participant:
 
 Here is an example of the two figures generated from the results:
 
-<img width="1702" height="1361" alt="percent_unhealthy_distribution" src="https://github.com/user-attachments/assets/36c4999e-e10a-407d-8d5f-5ab2ed9f487a" />
+Figure 1: % of foods judged unhealthy by condition
+
+Percent of foods judged unhealthy in each condition
+
 <img width="1868" height="1361" alt="percent_unhealthy_by_condition" src="https://github.com/user-attachments/assets/e6247798-241b-4e6b-9574-c7311401ec8b" />
 
- 
+
+Figure 2: Distribution of % unhealthy responses
+
+Distribution of percent unhealthy responses
+
+<img width="1702" height="1361" alt="percent_unhealthy_distribution" src="https://github.com/user-attachments/assets/36c4999e-e10a-407d-8d5f-5ab2ed9f487a" />
+
+Hope you enjoy the experiment!
+
+References:
+Hare, T. A., Camerer, C. F., & Rangel, A. (2009). Self-control in decision-making involves modulation of the vmPFC valuation system. Science, 324(5927), 646–648.
+Cecchini, M., & Warin, L. (2016). Impact of food labelling systems on food choices and eating behaviours: A systematic review and meta-analysis of randomized studies. Obesity Reviews, 17(3), 201–210.
+
